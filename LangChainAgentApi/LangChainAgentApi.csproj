@@ -9,11 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- LangChain .NET (tryAGI) - C# implementation of LangChain -->
-    <PackageReference Include="LangChain" Version="0.17.1" />
-    <PackageReference Include="LangChain.Providers.OpenAI" Version="0.17.0" />
-
-    <!-- Swagger / OpenAPI for easy API testing -->
+    <PackageReference Include="Npgsql" Version="8.0.3" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 

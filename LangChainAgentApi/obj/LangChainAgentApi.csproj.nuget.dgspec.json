@@ -46,13 +46,9 @@
           "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
-            "LangChain": {
+            "Npgsql": {
               "target": "Package",
-              "version": "[0.17.1, )"
-            },
-            "LangChain.Providers.OpenAI": {
-              "target": "Package",
-              "version": "[0.17.0, )"
+              "version": "[8.0.3, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",

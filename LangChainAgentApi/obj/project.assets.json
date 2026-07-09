@@ -2,235 +2,6 @@
   "version": 4,
   "targets": {
     "net8.0": {
-      "CSharpToJsonSchema/3.10.1": {
-        "type": "package",
-        "dependencies": {
-          "System.Text.Json": "9.0.0"
-        },
-        "compile": {
-          "lib/net8.0/CSharpToJsonSchema.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/CSharpToJsonSchema.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "LangChain/0.17.1": {
-        "type": "package",
-        "dependencies": {
-          "LangChain.Core": "0.17.1",
-          "LangChain.Extensions.DependencyInjection": "0.17.1",
-          "Microsoft.SemanticKernel.Connectors.InMemory": "1.74.0-preview",
-          "Ollama": "1.15.0",
-          "System.Text.Json": "10.0.6",
-          "tryAGI.Anthropic": "3.8.0",
-          "tryAGI.OpenAI": "4.2.0"
-        },
-        "compile": {
-          "lib/net8.0/LangChain.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/LangChain.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "LangChain.Core/0.17.1": {
-        "type": "package",
-        "dependencies": {
-          "LangChain.Databases.Abstractions": "0.17.1-dev.46",
-          "LangChain.DocumentLoaders.Abstractions": "0.17.1",
-          "LangChain.Polyfills": "0.17.1",
-          "LangChain.Splitters.Abstractions": "0.17.1",
-          "Microsoft.Extensions.AI": "10.4.1",
-          "Microsoft.Extensions.VectorData.Abstractions": "10.1.0"
-        },
-        "compile": {
-          "lib/net8.0/LangChain.Core.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/LangChain.Core.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "LangChain.Databases.Abstractions/0.17.1-dev.46": {
-        "type": "package",
-        "dependencies": {
-          "LangChain.Polyfills": "0.17.0",
-          "Microsoft.Extensions.AI.Abstractions": "10.4.1"
-        },
-        "compile": {
-          "lib/net8.0/LangChain.Databases.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/LangChain.Databases.Abstractions.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "LangChain.DocumentLoaders.Abstractions/0.17.1": {
-        "type": "package",
-        "dependencies": {
-          "LangChain.Polyfills": "0.17.1",
-          "System.Memory.Data": "10.0.6",
-          "System.Text.Json": "10.0.6"
-        },
-        "compile": {
-          "lib/net8.0/LangChain.DocumentLoaders.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/LangChain.DocumentLoaders.Abstractions.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "LangChain.Extensions.DependencyInjection/0.17.1": {
-        "type": "package",
-        "dependencies": {
-          "Microsoft.Extensions.AI": "10.4.1",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.6",
-          "System.Text.Json": "10.0.6"
-        },
-        "compile": {
-          "lib/net8.0/LangChain.Extensions.DependencyInjection.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/LangChain.Extensions.DependencyInjection.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "LangChain.Polyfills/0.17.1": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/LangChain.Polyfills.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/LangChain.Polyfills.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "LangChain.Providers.Abstractions/0.17.0": {
-        "type": "package",
-        "dependencies": {
-          "CSharpToJsonSchema": "3.10.1",
-          "System.Memory.Data": "9.0.1",
-          "System.Text.Json": "9.0.1"
-        },
-        "compile": {
-          "lib/net8.0/LangChain.Providers.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/LangChain.Providers.Abstractions.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "LangChain.Providers.OpenAI/0.17.0": {
-        "type": "package",
-        "dependencies": {
-          "LangChain.Polyfills": "0.16.0",
-          "LangChain.Providers.Abstractions": "0.17.0",
-          "tryAGI.OpenAI": "4.0.0"
-        },
-        "compile": {
-          "lib/net8.0/LangChain.Providers.OpenAI.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/LangChain.Providers.OpenAI.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "LangChain.Splitters.Abstractions/0.17.1": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/LangChain.Splitters.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/LangChain.Splitters.Abstractions.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Microsoft.Bcl.AsyncInterfaces/9.0.9": {
-        "type": "package",
-        "compile": {
-          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "Microsoft.Extensions.AI/10.4.1": {
-        "type": "package",
-        "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.4.1",
-          "Microsoft.Extensions.Caching.Abstractions": "10.0.4",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.4",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.4",
-          "System.Diagnostics.DiagnosticSource": "10.0.4",
-          "System.Numerics.Tensors": "10.0.4",
-          "System.Text.Json": "10.0.4",
-          "System.Threading.Channels": "10.0.4"
-        },
-        "compile": {
-          "lib/net8.0/Microsoft.Extensions.AI.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Microsoft.Extensions.AI.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Microsoft.Extensions.AI.Abstractions/10.4.1": {
-        "type": "package",
-        "dependencies": {
-          "System.Text.Json": "10.0.4"
-        },
-        "compile": {
-          "lib/net8.0/Microsoft.Extensions.AI.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Microsoft.Extensions.AI.Abstractions.dll": {
-            "related": ".xml"
-          }
-        }
-      },
       "Microsoft.Extensions.ApiDescription.Server/6.0.5": {
         "type": "package",
         "build": {
@@ -242,26 +13,7 @@
           "buildMultiTargeting/Microsoft.Extensions.ApiDescription.Server.targets": {}
         }
       },
-      "Microsoft.Extensions.Caching.Abstractions/10.0.4": {
-        "type": "package",
-        "dependencies": {
-          "Microsoft.Extensions.Primitives": "10.0.4"
-        },
-        "compile": {
-          "lib/net8.0/Microsoft.Extensions.Caching.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Microsoft.Extensions.Caching.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.6": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.0": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
@@ -274,14 +26,13 @@
           }
         },
         "build": {
-          "buildTransitive/net8.0/_._": {}
+          "buildTransitive/net6.0/_._": {}
         }
       },
-      "Microsoft.Extensions.Logging.Abstractions/10.0.4": {
+      "Microsoft.Extensions.Logging.Abstractions/8.0.0": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.4",
-          "System.Diagnostics.DiagnosticSource": "10.0.4"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.0"
         },
         "compile": {
           "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
@@ -294,45 +45,7 @@
           }
         },
         "build": {
-          "buildTransitive/net8.0/Microsoft.Extensions.Logging.Abstractions.targets": {}
-        }
-      },
-      "Microsoft.Extensions.Primitives/10.0.4": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/Microsoft.Extensions.Primitives.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Microsoft.Extensions.Primitives.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "Microsoft.Extensions.VectorData.Abstractions/10.1.0": {
-        "type": "package",
-        "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.4.0"
-        },
-        "compile": {
-          "lib/net8.0/Microsoft.Extensions.VectorData.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Microsoft.Extensions.VectorData.Abstractions.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Microsoft.NET.ILLink.Tasks/9.0.9": {
-        "type": "package",
-        "build": {
-          "build/_._": {}
+          "buildTransitive/net6.0/Microsoft.Extensions.Logging.Abstractions.targets": {}
         }
       },
       "Microsoft.OpenApi/1.6.14": {
@@ -348,39 +61,18 @@
           }
         }
       },
-      "Microsoft.SemanticKernel.Connectors.InMemory/1.74.0-preview": {
+      "Npgsql/8.0.3": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.4.0",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.4",
-          "Microsoft.Extensions.VectorData.Abstractions": "10.1.0",
-          "System.Linq.AsyncEnumerable": "10.0.4",
-          "System.Numerics.Tensors": "10.0.4"
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.0"
         },
         "compile": {
-          "lib/net8.0/Microsoft.SemanticKernel.Connectors.InMemory.dll": {
+          "lib/net8.0/Npgsql.dll": {
             "related": ".xml"
           }
         },
         "runtime": {
-          "lib/net8.0/Microsoft.SemanticKernel.Connectors.InMemory.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Ollama/1.15.0": {
-        "type": "package",
-        "dependencies": {
-          "CSharpToJsonSchema": "3.10.1",
-          "System.Text.Json": "9.0.0"
-        },
-        "compile": {
-          "lib/net8.0/Ollama.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Ollama.dll": {
+          "lib/net8.0/Npgsql.dll": {
             "related": ".xml"
           }
         }
@@ -447,582 +139,10 @@
         "frameworkReferences": [
           "Microsoft.AspNetCore.App"
         ]
-      },
-      "System.Diagnostics.DiagnosticSource/10.0.4": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/System.Diagnostics.DiagnosticSource.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/System.Diagnostics.DiagnosticSource.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.IO.Pipelines/10.0.6": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/System.IO.Pipelines.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/System.IO.Pipelines.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Linq.AsyncEnumerable/10.0.4": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/System.Linq.AsyncEnumerable.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/System.Linq.AsyncEnumerable.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Memory.Data/10.0.6": {
-        "type": "package",
-        "dependencies": {
-          "System.Text.Json": "10.0.6"
-        },
-        "compile": {
-          "lib/net8.0/System.Memory.Data.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/System.Memory.Data.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Net.ServerSentEvents/9.0.9": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/System.Net.ServerSentEvents.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/System.Net.ServerSentEvents.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Numerics.Tensors/10.0.4": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/System.Numerics.Tensors.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/System.Numerics.Tensors.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "System.Text.Encodings.Web/10.0.6": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/System.Text.Encodings.Web.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/System.Text.Encodings.Web.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        },
-        "runtimeTargets": {
-          "runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll": {
-            "assetType": "runtime",
-            "rid": "browser"
-          }
-        }
-      },
-      "System.Text.Json/10.0.6": {
-        "type": "package",
-        "dependencies": {
-          "System.IO.Pipelines": "10.0.6",
-          "System.Text.Encodings.Web": "10.0.6"
-        },
-        "compile": {
-          "lib/net8.0/System.Text.Json.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/System.Text.Json.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/System.Text.Json.targets": {}
-        }
-      },
-      "System.Threading.Channels/10.0.4": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/System.Threading.Channels.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/System.Threading.Channels.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "buildTransitive/net8.0/_._": {}
-        }
-      },
-      "Tiktoken/2.2.0": {
-        "type": "package",
-        "dependencies": {
-          "Tiktoken.Core": "2.2.0",
-          "Tiktoken.Encodings.cl100k": "2.2.0",
-          "Tiktoken.Encodings.o200k": "2.2.0"
-        },
-        "compile": {
-          "lib/net8.0/Tiktoken.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Tiktoken.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Tiktoken.Core/2.2.0": {
-        "type": "package",
-        "dependencies": {
-          "Tiktoken.Encodings.Abstractions": "2.2.0"
-        },
-        "compile": {
-          "lib/net8.0/Tiktoken.Core.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Tiktoken.Core.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Tiktoken.Encodings.Abstractions/2.2.0": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/Tiktoken.Encodings.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Tiktoken.Encodings.Abstractions.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Tiktoken.Encodings.cl100k/2.2.0": {
-        "type": "package",
-        "dependencies": {
-          "Tiktoken.Encodings.Abstractions": "2.2.0"
-        },
-        "compile": {
-          "lib/net8.0/Tiktoken.Encodings.cl100k.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Tiktoken.Encodings.cl100k.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Tiktoken.Encodings.o200k/2.2.0": {
-        "type": "package",
-        "dependencies": {
-          "Tiktoken.Encodings.Abstractions": "2.2.0"
-        },
-        "compile": {
-          "lib/net8.0/Tiktoken.Encodings.o200k.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Tiktoken.Encodings.o200k.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "tryAGI.Anthropic/3.8.0": {
-        "type": "package",
-        "dependencies": {
-          "CSharpToJsonSchema": "3.10.1",
-          "Microsoft.Bcl.AsyncInterfaces": "9.0.9",
-          "Microsoft.Extensions.AI.Abstractions": "9.9.1",
-          "Microsoft.NET.ILLink.Tasks": "9.0.9",
-          "System.Net.ServerSentEvents": "9.0.9",
-          "System.Text.Json": "9.0.9"
-        },
-        "compile": {
-          "lib/net8.0/Anthropic.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/Anthropic.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "tryAGI.OpenAI/4.2.0": {
-        "type": "package",
-        "dependencies": {
-          "CSharpToJsonSchema": "3.10.1",
-          "System.Text.Json": "9.0.1",
-          "Tiktoken": "2.2.0"
-        },
-        "compile": {
-          "lib/net8.0/tryAGI.OpenAI.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/tryAGI.OpenAI.dll": {
-            "related": ".xml"
-          }
-        }
       }
     }
   },
   "libraries": {
-    "CSharpToJsonSchema/3.10.1": {
-      "sha512": "d01LmVhNR2XRT5+XWrL8VKL4WKL7EGV9fSjCWRnnikgxq9y8vPj6XVxRPkcqCDruSlsB9mjdOeg5auIq9yjbig==",
-      "type": "package",
-      "path": "csharptojsonschema/3.10.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "analyzers/dotnet/CSharpToJsonSchema.Generators.dll",
-        "analyzers/dotnet/H.Generators.Extensions.dll",
-        "analyzers/dotnet/System.Collections.Immutable.dll",
-        "csharptojsonschema.3.10.1.nupkg.sha512",
-        "csharptojsonschema.nuspec",
-        "lib/net462/CSharpToJsonSchema.dll",
-        "lib/net462/CSharpToJsonSchema.xml",
-        "lib/net8.0/CSharpToJsonSchema.dll",
-        "lib/net8.0/CSharpToJsonSchema.xml",
-        "lib/net9.0/CSharpToJsonSchema.dll",
-        "lib/net9.0/CSharpToJsonSchema.xml",
-        "lib/netstandard2.0/CSharpToJsonSchema.dll",
-        "lib/netstandard2.0/CSharpToJsonSchema.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "LangChain/0.17.1": {
-      "sha512": "JyB5Q/GKYxwhw8I11HkcVf2nMrvcw5BSJsTAn5fTn5lBrqGbErrHxNpL1A53g855Z9qYTz00VSRmJmoAFTKZhw==",
-      "type": "package",
-      "path": "langchain/0.17.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "langchain.0.17.1.nupkg.sha512",
-        "langchain.nuspec",
-        "lib/net10.0/LangChain.dll",
-        "lib/net10.0/LangChain.xml",
-        "lib/net462/LangChain.dll",
-        "lib/net462/LangChain.xml",
-        "lib/net8.0/LangChain.dll",
-        "lib/net8.0/LangChain.xml",
-        "lib/net9.0/LangChain.dll",
-        "lib/net9.0/LangChain.xml",
-        "lib/netstandard2.0/LangChain.dll",
-        "lib/netstandard2.0/LangChain.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "LangChain.Core/0.17.1": {
-      "sha512": "fVI6oiq0HqkmHMdZXoa86Y/IdqLDH+4S9XM5WrGBCqA9ZO09C9jJfp5Tq4STPLpjJo+Uc7D+9u6rbnuZqcBjVw==",
-      "type": "package",
-      "path": "langchain.core/0.17.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "langchain.core.0.17.1.nupkg.sha512",
-        "langchain.core.nuspec",
-        "lib/net10.0/LangChain.Core.dll",
-        "lib/net10.0/LangChain.Core.xml",
-        "lib/net462/LangChain.Core.dll",
-        "lib/net462/LangChain.Core.xml",
-        "lib/net8.0/LangChain.Core.dll",
-        "lib/net8.0/LangChain.Core.xml",
-        "lib/net9.0/LangChain.Core.dll",
-        "lib/net9.0/LangChain.Core.xml",
-        "lib/netstandard2.0/LangChain.Core.dll",
-        "lib/netstandard2.0/LangChain.Core.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "LangChain.Databases.Abstractions/0.17.1-dev.46": {
-      "sha512": "XS3GE75vXLYXCp1qV8o8i6/iniJOAQH/AsgSMTLKg6Ed9fcLPynVMSM4jHukq9B9H/qogOwWIs570+UaUSKdxg==",
-      "type": "package",
-      "path": "langchain.databases.abstractions/0.17.1-dev.46",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "langchain.databases.abstractions.0.17.1-dev.46.nupkg.sha512",
-        "langchain.databases.abstractions.nuspec",
-        "lib/net10.0/LangChain.Databases.Abstractions.dll",
-        "lib/net10.0/LangChain.Databases.Abstractions.xml",
-        "lib/net462/LangChain.Databases.Abstractions.dll",
-        "lib/net462/LangChain.Databases.Abstractions.xml",
-        "lib/net8.0/LangChain.Databases.Abstractions.dll",
-        "lib/net8.0/LangChain.Databases.Abstractions.xml",
-        "lib/net9.0/LangChain.Databases.Abstractions.dll",
-        "lib/net9.0/LangChain.Databases.Abstractions.xml",
-        "lib/netstandard2.0/LangChain.Databases.Abstractions.dll",
-        "lib/netstandard2.0/LangChain.Databases.Abstractions.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "LangChain.DocumentLoaders.Abstractions/0.17.1": {
-      "sha512": "bLqGrCC/B4uTsnPOcv46INyMss3A6VD2FlAHlwCPyAhAZ/LuGYV8Wm2vQEu47icNvKEZlC6XvzRoPmPcNagEGQ==",
-      "type": "package",
-      "path": "langchain.documentloaders.abstractions/0.17.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "langchain.documentloaders.abstractions.0.17.1.nupkg.sha512",
-        "langchain.documentloaders.abstractions.nuspec",
-        "lib/net10.0/LangChain.DocumentLoaders.Abstractions.dll",
-        "lib/net10.0/LangChain.DocumentLoaders.Abstractions.xml",
-        "lib/net462/LangChain.DocumentLoaders.Abstractions.dll",
-        "lib/net462/LangChain.DocumentLoaders.Abstractions.xml",
-        "lib/net8.0/LangChain.DocumentLoaders.Abstractions.dll",
-        "lib/net8.0/LangChain.DocumentLoaders.Abstractions.xml",
-        "lib/net9.0/LangChain.DocumentLoaders.Abstractions.dll",
-        "lib/net9.0/LangChain.DocumentLoaders.Abstractions.xml",
-        "lib/netstandard2.0/LangChain.DocumentLoaders.Abstractions.dll",
-        "lib/netstandard2.0/LangChain.DocumentLoaders.Abstractions.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "LangChain.Extensions.DependencyInjection/0.17.1": {
-      "sha512": "HEGoTbyxEHtZxGIuVwreMW4bHbSmmc54M78M1fmSEJ3G5eJWRc/YMfm1W81k3XU28m+RZed2JqX8gJqPutaJuQ==",
-      "type": "package",
-      "path": "langchain.extensions.dependencyinjection/0.17.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "langchain.extensions.dependencyinjection.0.17.1.nupkg.sha512",
-        "langchain.extensions.dependencyinjection.nuspec",
-        "lib/net10.0/LangChain.Extensions.DependencyInjection.dll",
-        "lib/net10.0/LangChain.Extensions.DependencyInjection.xml",
-        "lib/net8.0/LangChain.Extensions.DependencyInjection.dll",
-        "lib/net8.0/LangChain.Extensions.DependencyInjection.xml",
-        "lib/net9.0/LangChain.Extensions.DependencyInjection.dll",
-        "lib/net9.0/LangChain.Extensions.DependencyInjection.xml",
-        "lib/netstandard2.0/LangChain.Extensions.DependencyInjection.dll",
-        "lib/netstandard2.0/LangChain.Extensions.DependencyInjection.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "LangChain.Polyfills/0.17.1": {
-      "sha512": "7xkaU/KtlxGuE6zFeCvudvIyrz1b9DzUwQkJivxXkv6NYNVpDmTf4WyBWQyJuFL1s1Ltyqd6vxU43fn539QZiQ==",
-      "type": "package",
-      "path": "langchain.polyfills/0.17.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "langchain.polyfills.0.17.1.nupkg.sha512",
-        "langchain.polyfills.nuspec",
-        "lib/net10.0/LangChain.Polyfills.dll",
-        "lib/net10.0/LangChain.Polyfills.xml",
-        "lib/net462/LangChain.Polyfills.dll",
-        "lib/net462/LangChain.Polyfills.xml",
-        "lib/net8.0/LangChain.Polyfills.dll",
-        "lib/net8.0/LangChain.Polyfills.xml",
-        "lib/net9.0/LangChain.Polyfills.dll",
-        "lib/net9.0/LangChain.Polyfills.xml",
-        "lib/netstandard2.0/LangChain.Polyfills.dll",
-        "lib/netstandard2.0/LangChain.Polyfills.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "LangChain.Providers.Abstractions/0.17.0": {
-      "sha512": "o8hEicJT7+ixH/1PXsHgBeL9VS31OTFlsOhCdYOyfGVyLUd1coPdGfOeRgGJT/ZXPM/W7eSHIF8otpgzKyF5vw==",
-      "type": "package",
-      "path": "langchain.providers.abstractions/0.17.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "langchain.providers.abstractions.0.17.0.nupkg.sha512",
-        "langchain.providers.abstractions.nuspec",
-        "lib/net462/LangChain.Providers.Abstractions.dll",
-        "lib/net462/LangChain.Providers.Abstractions.xml",
-        "lib/net8.0/LangChain.Providers.Abstractions.dll",
-        "lib/net8.0/LangChain.Providers.Abstractions.xml",
-        "lib/net9.0/LangChain.Providers.Abstractions.dll",
-        "lib/net9.0/LangChain.Providers.Abstractions.xml",
-        "lib/netstandard2.0/LangChain.Providers.Abstractions.dll",
-        "lib/netstandard2.0/LangChain.Providers.Abstractions.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "LangChain.Providers.OpenAI/0.17.0": {
-      "sha512": "CV3K/ADf1U7iW/rkwhO1H7mVHmQSDTtUkgciYvFm3EUKOeRe++//o5ry1tLp3cZI8ME7Kb2cb2BCq5KhsDRh8w==",
-      "type": "package",
-      "path": "langchain.providers.openai/0.17.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "langchain.providers.openai.0.17.0.nupkg.sha512",
-        "langchain.providers.openai.nuspec",
-        "lib/net462/LangChain.Providers.OpenAI.dll",
-        "lib/net462/LangChain.Providers.OpenAI.xml",
-        "lib/net8.0/LangChain.Providers.OpenAI.dll",
-        "lib/net8.0/LangChain.Providers.OpenAI.xml",
-        "lib/net9.0/LangChain.Providers.OpenAI.dll",
-        "lib/net9.0/LangChain.Providers.OpenAI.xml",
-        "lib/netstandard2.0/LangChain.Providers.OpenAI.dll",
-        "lib/netstandard2.0/LangChain.Providers.OpenAI.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "LangChain.Splitters.Abstractions/0.17.1": {
-      "sha512": "1pNb4Lz5TBoxcc4W8Ealx7VHwUk+i1+SH6p0zTgMhDDZi+nh0UHQ22lGkjwZl/WvPSKzgugXN/KOP3/xhTTG3g==",
-      "type": "package",
-      "path": "langchain.splitters.abstractions/0.17.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "langchain.splitters.abstractions.0.17.1.nupkg.sha512",
-        "langchain.splitters.abstractions.nuspec",
-        "lib/net10.0/LangChain.Splitters.Abstractions.dll",
-        "lib/net10.0/LangChain.Splitters.Abstractions.xml",
-        "lib/net462/LangChain.Splitters.Abstractions.dll",
-        "lib/net462/LangChain.Splitters.Abstractions.xml",
-        "lib/net8.0/LangChain.Splitters.Abstractions.dll",
-        "lib/net8.0/LangChain.Splitters.Abstractions.xml",
-        "lib/net9.0/LangChain.Splitters.Abstractions.dll",
-        "lib/net9.0/LangChain.Splitters.Abstractions.xml",
-        "lib/netstandard2.0/LangChain.Splitters.Abstractions.dll",
-        "lib/netstandard2.0/LangChain.Splitters.Abstractions.xml",
-        "nuget_icon.png"
-      ]
-    },
-    "Microsoft.Bcl.AsyncInterfaces/9.0.9": {
-      "sha512": "HVLnwIccvmsAySQM8N8q468DA/W/OddDB6deWXZDF0VPOwZ0utnm0aErfX4LnNVnsThtoPyVH0kCPPcitGcUdQ==",
-      "type": "package",
-      "path": "microsoft.bcl.asyncinterfaces/9.0.9",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "LICENSE.TXT",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/Microsoft.Bcl.AsyncInterfaces.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/Microsoft.Bcl.AsyncInterfaces.targets",
-        "lib/net462/Microsoft.Bcl.AsyncInterfaces.dll",
-        "lib/net462/Microsoft.Bcl.AsyncInterfaces.xml",
-        "lib/netstandard2.0/Microsoft.Bcl.AsyncInterfaces.dll",
-        "lib/netstandard2.0/Microsoft.Bcl.AsyncInterfaces.xml",
-        "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll",
-        "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.xml",
-        "microsoft.bcl.asyncinterfaces.9.0.9.nupkg.sha512",
-        "microsoft.bcl.asyncinterfaces.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "Microsoft.Extensions.AI/10.4.1": {
-      "sha512": "io38o6v3Tpbh++UqIcievOOTRwEyBpbNcudpZDjOo+DnAEQQvc3WqlChPipWLYH65cl9m8jiqH6ahHeasZzmOA==",
-      "type": "package",
-      "path": "microsoft.extensions.ai/10.4.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "README.md",
-        "lib/net10.0/Microsoft.Extensions.AI.dll",
-        "lib/net10.0/Microsoft.Extensions.AI.xml",
-        "lib/net462/Microsoft.Extensions.AI.dll",
-        "lib/net462/Microsoft.Extensions.AI.xml",
-        "lib/net8.0/Microsoft.Extensions.AI.dll",
-        "lib/net8.0/Microsoft.Extensions.AI.xml",
-        "lib/net9.0/Microsoft.Extensions.AI.dll",
-        "lib/net9.0/Microsoft.Extensions.AI.xml",
-        "lib/netstandard2.0/Microsoft.Extensions.AI.dll",
-        "lib/netstandard2.0/Microsoft.Extensions.AI.xml",
-        "microsoft.extensions.ai.10.4.1.nupkg.sha512",
-        "microsoft.extensions.ai.nuspec"
-      ]
-    },
-    "Microsoft.Extensions.AI.Abstractions/10.4.1": {
-      "sha512": "ZxhU/wg9BOc3ohibhLl18toPLWm96ysQoE+3OhCgrZ0TUPZd7bsUmGteeatz08yweyuPIEhtyUzEZTF+3bMWEQ==",
-      "type": "package",
-      "path": "microsoft.extensions.ai.abstractions/10.4.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "README.md",
-        "lib/net10.0/Microsoft.Extensions.AI.Abstractions.dll",
-        "lib/net10.0/Microsoft.Extensions.AI.Abstractions.xml",
-        "lib/net462/Microsoft.Extensions.AI.Abstractions.dll",
-        "lib/net462/Microsoft.Extensions.AI.Abstractions.xml",
-        "lib/net8.0/Microsoft.Extensions.AI.Abstractions.dll",
-        "lib/net8.0/Microsoft.Extensions.AI.Abstractions.xml",
-        "lib/net9.0/Microsoft.Extensions.AI.Abstractions.dll",
-        "lib/net9.0/Microsoft.Extensions.AI.Abstractions.xml",
-        "lib/netstandard2.0/Microsoft.Extensions.AI.Abstractions.dll",
-        "lib/netstandard2.0/Microsoft.Extensions.AI.Abstractions.xml",
-        "microsoft.extensions.ai.abstractions.10.4.1.nupkg.sha512",
-        "microsoft.extensions.ai.abstractions.nuspec"
-      ]
-    },
     "Microsoft.Extensions.ApiDescription.Server/6.0.5": {
       "sha512": "Ckb5EDBUNJdFWyajfXzUIMRkhf52fHZOQuuZg/oiu8y7zDCVwD0iHhew6MnThjHmevanpxL3f5ci2TtHQEN6bw==",
       "type": "package",
@@ -1254,74 +374,47 @@
         "tools/netcoreapp2.1/System.Diagnostics.DiagnosticSource.dll"
       ]
     },
-    "Microsoft.Extensions.Caching.Abstractions/10.0.4": {
-      "sha512": "uDRooaV6N3WZ0kdlNPMB68/MdGn/in1Fs7Db7DnIm85RBTPy4P321WO+daAImiYpH5dekjNggDqy1N44WaIlMA==",
+    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.0": {
+      "sha512": "cjWrLkJXK0rs4zofsK4bSdg+jhDLTaxrkXu4gS6Y7MAlCvRyNNgwY/lJi5RDlQOnSZweHqoyvgvbdvQsRIW+hg==",
       "type": "package",
-      "path": "microsoft.extensions.caching.abstractions/10.0.4",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/Microsoft.Extensions.Caching.Abstractions.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.Caching.Abstractions.targets",
-        "lib/net10.0/Microsoft.Extensions.Caching.Abstractions.dll",
-        "lib/net10.0/Microsoft.Extensions.Caching.Abstractions.xml",
-        "lib/net462/Microsoft.Extensions.Caching.Abstractions.dll",
-        "lib/net462/Microsoft.Extensions.Caching.Abstractions.xml",
-        "lib/net8.0/Microsoft.Extensions.Caching.Abstractions.dll",
-        "lib/net8.0/Microsoft.Extensions.Caching.Abstractions.xml",
-        "lib/net9.0/Microsoft.Extensions.Caching.Abstractions.dll",
-        "lib/net9.0/Microsoft.Extensions.Caching.Abstractions.xml",
-        "lib/netstandard2.0/Microsoft.Extensions.Caching.Abstractions.dll",
-        "lib/netstandard2.0/Microsoft.Extensions.Caching.Abstractions.xml",
-        "microsoft.extensions.caching.abstractions.10.0.4.nupkg.sha512",
-        "microsoft.extensions.caching.abstractions.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.6": {
-      "sha512": "w+dX4SIr1X9yegX2yX2dU1XtP4JAUVNdvOG/Evn+H+ndn96YzfIPX52FALXChrRNWFR9l77FQyg1mB7WQo6iOA==",
-      "type": "package",
-      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.6",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
+        "LICENSE.TXT",
         "PACKAGE.md",
         "THIRD-PARTY-NOTICES.TXT",
         "buildTransitive/net461/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
         "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
+        "buildTransitive/net6.0/_._",
         "buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
-        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
-        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
         "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
         "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
         "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
         "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
-        "lib/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
-        "lib/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
         "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
         "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
         "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
         "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
-        "microsoft.extensions.dependencyinjection.abstractions.10.0.6.nupkg.sha512",
+        "microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
         "microsoft.extensions.dependencyinjection.abstractions.nuspec",
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.Extensions.Logging.Abstractions/10.0.4": {
-      "sha512": "PDMMt7fvBatv6hcxxyJtXIzSwn7Dy00W6I2vDAOTYrQqNM2dF5A2L9n0uMzdPz2IPoNZWkAmYjoOCEdDLq0i4w==",
+    "Microsoft.Extensions.Logging.Abstractions/8.0.0": {
+      "sha512": "arDBqTgFCyS0EvRV7O3MZturChstm50OJ0y9bDJvAcmEPJm0FFpFyjU/JLYyStNGGey081DvnQYlncNX5SJJGA==",
       "type": "package",
-      "path": "microsoft.extensions.logging.abstractions/10.0.4",
+      "path": "microsoft.extensions.logging.abstractions/8.0.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "Icon.png",
+        "LICENSE.TXT",
         "PACKAGE.md",
         "THIRD-PARTY-NOTICES.TXT",
         "analyzers/dotnet/roslyn3.11/cs/Microsoft.Extensions.Logging.Generators.dll",
@@ -1368,124 +461,21 @@
         "analyzers/dotnet/roslyn4.4/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
         "buildTransitive/net461/Microsoft.Extensions.Logging.Abstractions.targets",
         "buildTransitive/net462/Microsoft.Extensions.Logging.Abstractions.targets",
-        "buildTransitive/net8.0/Microsoft.Extensions.Logging.Abstractions.targets",
+        "buildTransitive/net6.0/Microsoft.Extensions.Logging.Abstractions.targets",
         "buildTransitive/netcoreapp2.0/Microsoft.Extensions.Logging.Abstractions.targets",
         "buildTransitive/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.targets",
-        "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll",
-        "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.xml",
         "lib/net462/Microsoft.Extensions.Logging.Abstractions.dll",
         "lib/net462/Microsoft.Extensions.Logging.Abstractions.xml",
+        "lib/net6.0/Microsoft.Extensions.Logging.Abstractions.dll",
+        "lib/net6.0/Microsoft.Extensions.Logging.Abstractions.xml",
+        "lib/net7.0/Microsoft.Extensions.Logging.Abstractions.dll",
+        "lib/net7.0/Microsoft.Extensions.Logging.Abstractions.xml",
         "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll",
         "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.xml",
-        "lib/net9.0/Microsoft.Extensions.Logging.Abstractions.dll",
-        "lib/net9.0/Microsoft.Extensions.Logging.Abstractions.xml",
         "lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.dll",
         "lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.xml",
-        "microsoft.extensions.logging.abstractions.10.0.4.nupkg.sha512",
+        "microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
         "microsoft.extensions.logging.abstractions.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "Microsoft.Extensions.Primitives/10.0.4": {
-      "sha512": "lABYqiRH9HgYJsjzO3W7+cucUwWXhEkiyrRylANdIubnzcESlkIsLowXpQ4E+sc7kjMLbk1hk5oxw4qTKowTEg==",
-      "type": "package",
-      "path": "microsoft.extensions.primitives/10.0.4",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/Microsoft.Extensions.Primitives.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.Primitives.targets",
-        "lib/net10.0/Microsoft.Extensions.Primitives.dll",
-        "lib/net10.0/Microsoft.Extensions.Primitives.xml",
-        "lib/net462/Microsoft.Extensions.Primitives.dll",
-        "lib/net462/Microsoft.Extensions.Primitives.xml",
-        "lib/net8.0/Microsoft.Extensions.Primitives.dll",
-        "lib/net8.0/Microsoft.Extensions.Primitives.xml",
-        "lib/net9.0/Microsoft.Extensions.Primitives.dll",
-        "lib/net9.0/Microsoft.Extensions.Primitives.xml",
-        "lib/netstandard2.0/Microsoft.Extensions.Primitives.dll",
-        "lib/netstandard2.0/Microsoft.Extensions.Primitives.xml",
-        "microsoft.extensions.primitives.10.0.4.nupkg.sha512",
-        "microsoft.extensions.primitives.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "Microsoft.Extensions.VectorData.Abstractions/10.1.0": {
-      "sha512": "I2XfmqEOWOq0Esbo0eWQ6WE5MAJkGyIs057F8ncmPCLJFw9b1IB7Jj5WiFlH6C5YXCAG9Z91QMBD/SkcMLhE7w==",
-      "type": "package",
-      "path": "microsoft.extensions.vectordata.abstractions/10.1.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "NUGET.md",
-        "PACKAGE.md",
-        "icon.png",
-        "lib/net10.0/Microsoft.Extensions.VectorData.Abstractions.dll",
-        "lib/net10.0/Microsoft.Extensions.VectorData.Abstractions.xml",
-        "lib/net462/Microsoft.Extensions.VectorData.Abstractions.dll",
-        "lib/net462/Microsoft.Extensions.VectorData.Abstractions.xml",
-        "lib/net8.0/Microsoft.Extensions.VectorData.Abstractions.dll",
-        "lib/net8.0/Microsoft.Extensions.VectorData.Abstractions.xml",
-        "lib/netstandard2.0/Microsoft.Extensions.VectorData.Abstractions.dll",
-        "lib/netstandard2.0/Microsoft.Extensions.VectorData.Abstractions.xml",
-        "microsoft.extensions.vectordata.abstractions.10.1.0.nupkg.sha512",
-        "microsoft.extensions.vectordata.abstractions.nuspec",
-        "neticon.png"
-      ]
-    },
-    "Microsoft.NET.ILLink.Tasks/9.0.9": {
-      "sha512": "cHi1os/s6aobEgNkbOh/jW+ru//rHuedvj4PmTh2mMY7et/mJjqphBeXeKCesDvMd0+E2JyX9EPZZC4VRKslXg==",
-      "type": "package",
-      "path": "microsoft.net.illink.tasks/9.0.9",
-      "hasTools": true,
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "LICENSE.TXT",
-        "Sdk/Sdk.props",
-        "THIRD-PARTY-NOTICES.TXT",
-        "analyzers/dotnet/cs/ILLink.CodeFixProvider.dll",
-        "analyzers/dotnet/cs/ILLink.RoslynAnalyzer.dll",
-        "build/Microsoft.NET.ILLink.Analyzers.props",
-        "build/Microsoft.NET.ILLink.Tasks.props",
-        "build/Microsoft.NET.ILLink.targets",
-        "microsoft.net.illink.tasks.9.0.9.nupkg.sha512",
-        "microsoft.net.illink.tasks.nuspec",
-        "tools/net472/ILLink.Tasks.dll",
-        "tools/net472/ILLink.Tasks.dll.config",
-        "tools/net472/Mono.Cecil.Mdb.dll",
-        "tools/net472/Mono.Cecil.Pdb.dll",
-        "tools/net472/Mono.Cecil.Rocks.dll",
-        "tools/net472/Mono.Cecil.dll",
-        "tools/net472/Sdk/Sdk.props",
-        "tools/net472/System.Buffers.dll",
-        "tools/net472/System.Collections.Immutable.dll",
-        "tools/net472/System.Memory.dll",
-        "tools/net472/System.Numerics.Vectors.dll",
-        "tools/net472/System.Reflection.Metadata.dll",
-        "tools/net472/System.Runtime.CompilerServices.Unsafe.dll",
-        "tools/net472/build/Microsoft.NET.ILLink.Analyzers.props",
-        "tools/net472/build/Microsoft.NET.ILLink.Tasks.props",
-        "tools/net472/build/Microsoft.NET.ILLink.targets",
-        "tools/net9.0/ILLink.Tasks.deps.json",
-        "tools/net9.0/ILLink.Tasks.dll",
-        "tools/net9.0/Mono.Cecil.Mdb.dll",
-        "tools/net9.0/Mono.Cecil.Pdb.dll",
-        "tools/net9.0/Mono.Cecil.Rocks.dll",
-        "tools/net9.0/Mono.Cecil.dll",
-        "tools/net9.0/Sdk/Sdk.props",
-        "tools/net9.0/build/Microsoft.NET.ILLink.Analyzers.props",
-        "tools/net9.0/build/Microsoft.NET.ILLink.Tasks.props",
-        "tools/net9.0/build/Microsoft.NET.ILLink.targets",
-        "tools/net9.0/illink.deps.json",
-        "tools/net9.0/illink.dll",
-        "tools/net9.0/illink.runtimeconfig.json",
         "useSharedDesignerContext.txt"
       ]
     },
@@ -1504,47 +494,27 @@
         "microsoft.openapi.nuspec"
       ]
     },
-    "Microsoft.SemanticKernel.Connectors.InMemory/1.74.0-preview": {
-      "sha512": "sDhrrF/nKO9AhMTHa7RTom9YhMQqTsTJrAfnomFtGlgl3bGU+SL+DCd9jwv8pEZ/+PCOhvU6o9lZU+g+3z4EPg==",
+    "Npgsql/8.0.3": {
+      "sha512": "6WEmzsQJCZAlUG1pThKg/RmeF6V+I0DmBBBE/8YzpRtEzhyZzKcK7ulMANDm5CkxrALBEC8H+5plxHWtIL7xnA==",
       "type": "package",
-      "path": "microsoft.semantickernel.connectors.inmemory/1.74.0-preview",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "NUGET.md",
-        "VECTORDATA-CONNECTORS-NUGET.md",
-        "icon.png",
-        "lib/net10.0/Microsoft.SemanticKernel.Connectors.InMemory.dll",
-        "lib/net10.0/Microsoft.SemanticKernel.Connectors.InMemory.xml",
-        "lib/net462/Microsoft.SemanticKernel.Connectors.InMemory.dll",
-        "lib/net462/Microsoft.SemanticKernel.Connectors.InMemory.xml",
-        "lib/net8.0/Microsoft.SemanticKernel.Connectors.InMemory.dll",
-        "lib/net8.0/Microsoft.SemanticKernel.Connectors.InMemory.xml",
-        "lib/netstandard2.0/Microsoft.SemanticKernel.Connectors.InMemory.dll",
-        "lib/netstandard2.0/Microsoft.SemanticKernel.Connectors.InMemory.xml",
-        "microsoft.semantickernel.connectors.inmemory.1.74.0-preview.nupkg.sha512",
-        "microsoft.semantickernel.connectors.inmemory.nuspec"
-      ]
-    },
-    "Ollama/1.15.0": {
-      "sha512": "LTvqh9YP3O/K+O/0IcRIVX1WADHo+02v4hQPO72d1DiHbKkNctiR8KZVqq3lF7HVrzmdhcRtf/y7NIm51G9BEA==",
-      "type": "package",
-      "path": "ollama/1.15.0",
+      "path": "npgsql/8.0.3",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "README.md",
-        "lib/net462/Ollama.dll",
-        "lib/net462/Ollama.xml",
-        "lib/net8.0/Ollama.dll",
-        "lib/net8.0/Ollama.xml",
-        "lib/net9.0/Ollama.dll",
-        "lib/net9.0/Ollama.xml",
-        "lib/netstandard2.0/Ollama.dll",
-        "lib/netstandard2.0/Ollama.xml",
-        "nuget_icon.png",
-        "ollama.1.15.0.nupkg.sha512",
-        "ollama.nuspec"
+        "lib/net6.0/Npgsql.dll",
+        "lib/net6.0/Npgsql.xml",
+        "lib/net7.0/Npgsql.dll",
+        "lib/net7.0/Npgsql.xml",
+        "lib/net8.0/Npgsql.dll",
+        "lib/net8.0/Npgsql.xml",
+        "lib/netstandard2.0/Npgsql.dll",
+        "lib/netstandard2.0/Npgsql.xml",
+        "lib/netstandard2.1/Npgsql.dll",
+        "lib/netstandard2.1/Npgsql.xml",
+        "npgsql.8.0.3.nupkg.sha512",
+        "npgsql.nuspec",
+        "postgresql.png"
       ]
     },
     "Swashbuckle.AspNetCore/6.6.2": {
@@ -1648,481 +618,11 @@
         "swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512",
         "swashbuckle.aspnetcore.swaggerui.nuspec"
       ]
-    },
-    "System.Diagnostics.DiagnosticSource/10.0.4": {
-      "sha512": "WBD8SloNQ9Fp+6Iz+H42w5/VdwYPz9q7iuT6V5ng2FrtR1bYsewmQ3i2PqRR4NnuSZobJ/XtiKkbQyrheDHHdQ==",
-      "type": "package",
-      "path": "system.diagnostics.diagnosticsource/10.0.4",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Diagnostics.DiagnosticSource.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Diagnostics.DiagnosticSource.targets",
-        "lib/net10.0/System.Diagnostics.DiagnosticSource.dll",
-        "lib/net10.0/System.Diagnostics.DiagnosticSource.xml",
-        "lib/net462/System.Diagnostics.DiagnosticSource.dll",
-        "lib/net462/System.Diagnostics.DiagnosticSource.xml",
-        "lib/net8.0/System.Diagnostics.DiagnosticSource.dll",
-        "lib/net8.0/System.Diagnostics.DiagnosticSource.xml",
-        "lib/net9.0/System.Diagnostics.DiagnosticSource.dll",
-        "lib/net9.0/System.Diagnostics.DiagnosticSource.xml",
-        "lib/netstandard2.0/System.Diagnostics.DiagnosticSource.dll",
-        "lib/netstandard2.0/System.Diagnostics.DiagnosticSource.xml",
-        "system.diagnostics.diagnosticsource.10.0.4.nupkg.sha512",
-        "system.diagnostics.diagnosticsource.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.IO.Pipelines/10.0.6": {
-      "sha512": "98dV8iAMdOzlB7iZ8OOJ3Wj/LNMV+x2c0DCM4EyFEz/kEVmB1+49HwnocY703amF2BguoZZXk4t3lPSfbcHOgA==",
-      "type": "package",
-      "path": "system.io.pipelines/10.0.6",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.IO.Pipelines.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.IO.Pipelines.targets",
-        "lib/net10.0/System.IO.Pipelines.dll",
-        "lib/net10.0/System.IO.Pipelines.xml",
-        "lib/net462/System.IO.Pipelines.dll",
-        "lib/net462/System.IO.Pipelines.xml",
-        "lib/net8.0/System.IO.Pipelines.dll",
-        "lib/net8.0/System.IO.Pipelines.xml",
-        "lib/net9.0/System.IO.Pipelines.dll",
-        "lib/net9.0/System.IO.Pipelines.xml",
-        "lib/netstandard2.0/System.IO.Pipelines.dll",
-        "lib/netstandard2.0/System.IO.Pipelines.xml",
-        "system.io.pipelines.10.0.6.nupkg.sha512",
-        "system.io.pipelines.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Linq.AsyncEnumerable/10.0.4": {
-      "sha512": "zGjd0H9R+1ojPL5D5kwvHgKMm4aohcYOChSQrxb9s295xQNxgXhs9L4qAL34SbA2TfRFuAvPTF7AAqPeNacRcg==",
-      "type": "package",
-      "path": "system.linq.asyncenumerable/10.0.4",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Linq.AsyncEnumerable.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Linq.AsyncEnumerable.targets",
-        "lib/net10.0/System.Linq.AsyncEnumerable.dll",
-        "lib/net10.0/System.Linq.AsyncEnumerable.xml",
-        "lib/net462/System.Linq.AsyncEnumerable.dll",
-        "lib/net462/System.Linq.AsyncEnumerable.xml",
-        "lib/net8.0/System.Linq.AsyncEnumerable.dll",
-        "lib/net8.0/System.Linq.AsyncEnumerable.xml",
-        "lib/net9.0/System.Linq.AsyncEnumerable.dll",
-        "lib/net9.0/System.Linq.AsyncEnumerable.xml",
-        "lib/netstandard2.0/System.Linq.AsyncEnumerable.dll",
-        "lib/netstandard2.0/System.Linq.AsyncEnumerable.xml",
-        "system.linq.asyncenumerable.10.0.4.nupkg.sha512",
-        "system.linq.asyncenumerable.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Memory.Data/10.0.6": {
-      "sha512": "n6sdU4Y76nRgdfjgru93e13WLWdIQ2KSf10yewuGGqzDpASdgJw6xfpyAuM660Iuj0nwYwtmV2nZATwnl1I39A==",
-      "type": "package",
-      "path": "system.memory.data/10.0.6",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Memory.Data.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Memory.Data.targets",
-        "lib/net10.0/System.Memory.Data.dll",
-        "lib/net10.0/System.Memory.Data.xml",
-        "lib/net462/System.Memory.Data.dll",
-        "lib/net462/System.Memory.Data.xml",
-        "lib/net8.0/System.Memory.Data.dll",
-        "lib/net8.0/System.Memory.Data.xml",
-        "lib/net9.0/System.Memory.Data.dll",
-        "lib/net9.0/System.Memory.Data.xml",
-        "lib/netstandard2.0/System.Memory.Data.dll",
-        "lib/netstandard2.0/System.Memory.Data.xml",
-        "system.memory.data.10.0.6.nupkg.sha512",
-        "system.memory.data.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Net.ServerSentEvents/9.0.9": {
-      "sha512": "zEISfefh8BYD5m+GMsYJnodiTaz2fDBEOrLgYH7VsQhMIzNkcuSsg9Df/d3zywYX5ohCyCJ5AOax50XLKnXyjw==",
-      "type": "package",
-      "path": "system.net.serversentevents/9.0.9",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "LICENSE.TXT",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Net.ServerSentEvents.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Net.ServerSentEvents.targets",
-        "lib/net462/System.Net.ServerSentEvents.dll",
-        "lib/net462/System.Net.ServerSentEvents.xml",
-        "lib/net8.0/System.Net.ServerSentEvents.dll",
-        "lib/net8.0/System.Net.ServerSentEvents.xml",
-        "lib/net9.0/System.Net.ServerSentEvents.dll",
-        "lib/net9.0/System.Net.ServerSentEvents.xml",
-        "lib/netstandard2.0/System.Net.ServerSentEvents.dll",
-        "lib/netstandard2.0/System.Net.ServerSentEvents.xml",
-        "system.net.serversentevents.9.0.9.nupkg.sha512",
-        "system.net.serversentevents.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Numerics.Tensors/10.0.4": {
-      "sha512": "EK8wJVxnVfeCzchnEqVjIfZDpVIcmjfjUs9x1nzI41X2naPGT57QjoHlQJma2vDQUxEtPQiGv/v90mwcflx6mQ==",
-      "type": "package",
-      "path": "system.numerics.tensors/10.0.4",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Numerics.Tensors.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Numerics.Tensors.targets",
-        "lib/net10.0/System.Numerics.Tensors.dll",
-        "lib/net10.0/System.Numerics.Tensors.xml",
-        "lib/net462/System.Numerics.Tensors.dll",
-        "lib/net462/System.Numerics.Tensors.xml",
-        "lib/net8.0/System.Numerics.Tensors.dll",
-        "lib/net8.0/System.Numerics.Tensors.xml",
-        "lib/net9.0/System.Numerics.Tensors.dll",
-        "lib/net9.0/System.Numerics.Tensors.xml",
-        "lib/netstandard2.0/System.Numerics.Tensors.dll",
-        "lib/netstandard2.0/System.Numerics.Tensors.xml",
-        "system.numerics.tensors.10.0.4.nupkg.sha512",
-        "system.numerics.tensors.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Text.Encodings.Web/10.0.6": {
-      "sha512": "o7zWD39jHesxpHyMSWAf+CjM+NaEIV49IJ8tasAsnaVkRcLP33+5aobgxeKLJRLQQfeciO7BbW5vXCUMzPoU6w==",
-      "type": "package",
-      "path": "system.text.encodings.web/10.0.6",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Text.Encodings.Web.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Text.Encodings.Web.targets",
-        "lib/net10.0/System.Text.Encodings.Web.dll",
-        "lib/net10.0/System.Text.Encodings.Web.xml",
-        "lib/net462/System.Text.Encodings.Web.dll",
-        "lib/net462/System.Text.Encodings.Web.xml",
-        "lib/net8.0/System.Text.Encodings.Web.dll",
-        "lib/net8.0/System.Text.Encodings.Web.xml",
-        "lib/net9.0/System.Text.Encodings.Web.dll",
-        "lib/net9.0/System.Text.Encodings.Web.xml",
-        "lib/netstandard2.0/System.Text.Encodings.Web.dll",
-        "lib/netstandard2.0/System.Text.Encodings.Web.xml",
-        "runtimes/browser/lib/net10.0/System.Text.Encodings.Web.dll",
-        "runtimes/browser/lib/net10.0/System.Text.Encodings.Web.xml",
-        "runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll",
-        "runtimes/browser/lib/net8.0/System.Text.Encodings.Web.xml",
-        "runtimes/wasi/lib/net10.0/System.Text.Encodings.Web.dll",
-        "runtimes/wasi/lib/net10.0/System.Text.Encodings.Web.xml",
-        "runtimes/win/lib/net9.0/System.Text.Encodings.Web.dll",
-        "runtimes/win/lib/net9.0/System.Text.Encodings.Web.xml",
-        "system.text.encodings.web.10.0.6.nupkg.sha512",
-        "system.text.encodings.web.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Text.Json/10.0.6": {
-      "sha512": "eU/JSsGWpQPE+rkBJjFjsmtaPsu1kCLqFYeW3NS715+z/dP2/BsCl6R7BFGcjhg+rm5WHblllC3p7QS+sS3HtA==",
-      "type": "package",
-      "path": "system.text.json/10.0.6",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "analyzers/dotnet/roslyn3.11/cs/System.Text.Json.SourceGeneration.dll",
-        "analyzers/dotnet/roslyn3.11/cs/cs/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/de/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/es/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/fr/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/it/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/ja/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/ko/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/pl/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/pt-BR/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/ru/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/tr/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/zh-Hans/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn3.11/cs/zh-Hant/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/System.Text.Json.SourceGeneration.dll",
-        "analyzers/dotnet/roslyn4.0/cs/cs/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/de/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/es/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/fr/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/it/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/ja/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/ko/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/pl/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/pt-BR/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/ru/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/tr/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/zh-Hans/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.0/cs/zh-Hant/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/System.Text.Json.SourceGeneration.dll",
-        "analyzers/dotnet/roslyn4.4/cs/cs/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/de/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/es/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/fr/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/it/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/ja/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/ko/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/pl/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/pt-BR/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/ru/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/tr/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/zh-Hans/System.Text.Json.SourceGeneration.resources.dll",
-        "analyzers/dotnet/roslyn4.4/cs/zh-Hant/System.Text.Json.SourceGeneration.resources.dll",
-        "buildTransitive/net461/System.Text.Json.targets",
-        "buildTransitive/net462/System.Text.Json.targets",
-        "buildTransitive/net8.0/System.Text.Json.targets",
-        "buildTransitive/netcoreapp2.0/System.Text.Json.targets",
-        "buildTransitive/netstandard2.0/System.Text.Json.targets",
-        "lib/net10.0/System.Text.Json.dll",
-        "lib/net10.0/System.Text.Json.xml",
-        "lib/net462/System.Text.Json.dll",
-        "lib/net462/System.Text.Json.xml",
-        "lib/net8.0/System.Text.Json.dll",
-        "lib/net8.0/System.Text.Json.xml",
-        "lib/net9.0/System.Text.Json.dll",
-        "lib/net9.0/System.Text.Json.xml",
-        "lib/netstandard2.0/System.Text.Json.dll",
-        "lib/netstandard2.0/System.Text.Json.xml",
-        "system.text.json.10.0.6.nupkg.sha512",
-        "system.text.json.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "System.Threading.Channels/10.0.4": {
-      "sha512": "YkecPP9I3PjRouQJzG/JwUoiASqHKddXQrgu+CKHra6yFv6AmTr8PCwzHanNus/kDeujWM4Bqunx7dYFRiPErg==",
-      "type": "package",
-      "path": "system.threading.channels/10.0.4",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "buildTransitive/net461/System.Threading.Channels.targets",
-        "buildTransitive/net462/_._",
-        "buildTransitive/net8.0/_._",
-        "buildTransitive/netcoreapp2.0/System.Threading.Channels.targets",
-        "lib/net10.0/System.Threading.Channels.dll",
-        "lib/net10.0/System.Threading.Channels.xml",
-        "lib/net462/System.Threading.Channels.dll",
-        "lib/net462/System.Threading.Channels.xml",
-        "lib/net8.0/System.Threading.Channels.dll",
-        "lib/net8.0/System.Threading.Channels.xml",
-        "lib/net9.0/System.Threading.Channels.dll",
-        "lib/net9.0/System.Threading.Channels.xml",
-        "lib/netstandard2.0/System.Threading.Channels.dll",
-        "lib/netstandard2.0/System.Threading.Channels.xml",
-        "lib/netstandard2.1/System.Threading.Channels.dll",
-        "lib/netstandard2.1/System.Threading.Channels.xml",
-        "system.threading.channels.10.0.4.nupkg.sha512",
-        "system.threading.channels.nuspec",
-        "useSharedDesignerContext.txt"
-      ]
-    },
-    "Tiktoken/2.2.0": {
-      "sha512": "zOwPjC2CHlN56cdwsMDaCehUXZ0K8cflVZaiXNvyTbyrKTeBVtpioaHRL8PsndruKfwG9vkbOdbz7MHI/DNyag==",
-      "type": "package",
-      "path": "tiktoken/2.2.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "lib/net462/Tiktoken.dll",
-        "lib/net462/Tiktoken.xml",
-        "lib/net8.0/Tiktoken.dll",
-        "lib/net8.0/Tiktoken.xml",
-        "lib/net9.0/Tiktoken.dll",
-        "lib/net9.0/Tiktoken.xml",
-        "lib/netstandard2.0/Tiktoken.dll",
-        "lib/netstandard2.0/Tiktoken.xml",
-        "lib/netstandard2.1/Tiktoken.dll",
-        "lib/netstandard2.1/Tiktoken.xml",
-        "nuget_icon.png",
-        "tiktoken.2.2.0.nupkg.sha512",
-        "tiktoken.nuspec"
-      ]
-    },
-    "Tiktoken.Core/2.2.0": {
-      "sha512": "VUAPJElUMGTtAmVD63IVmHAZ4D3Ac5HzfVORQXF+XuPJ1PCrlt/T9l9xPghdPT+3jL7iDgYMvaTug/Uhe146OA==",
-      "type": "package",
-      "path": "tiktoken.core/2.2.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "lib/net462/Tiktoken.Core.dll",
-        "lib/net462/Tiktoken.Core.xml",
-        "lib/net8.0/Tiktoken.Core.dll",
-        "lib/net8.0/Tiktoken.Core.xml",
-        "lib/net9.0/Tiktoken.Core.dll",
-        "lib/net9.0/Tiktoken.Core.xml",
-        "lib/netstandard2.0/Tiktoken.Core.dll",
-        "lib/netstandard2.0/Tiktoken.Core.xml",
-        "lib/netstandard2.1/Tiktoken.Core.dll",
-        "lib/netstandard2.1/Tiktoken.Core.xml",
-        "nuget_icon.png",
-        "tiktoken.core.2.2.0.nupkg.sha512",
-        "tiktoken.core.nuspec"
-      ]
-    },
-    "Tiktoken.Encodings.Abstractions/2.2.0": {
-      "sha512": "UTZNDsdhrAa0C3c4xasumGAxQWsrCsZ0zCA9DcoD8pQ28FO7iQeLJ6cPQXt+AiWzl+ZoTOk4YJ6wZAyOME7YnQ==",
-      "type": "package",
-      "path": "tiktoken.encodings.abstractions/2.2.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "lib/net462/Tiktoken.Encodings.Abstractions.dll",
-        "lib/net462/Tiktoken.Encodings.Abstractions.xml",
-        "lib/net8.0/Tiktoken.Encodings.Abstractions.dll",
-        "lib/net8.0/Tiktoken.Encodings.Abstractions.xml",
-        "lib/net9.0/Tiktoken.Encodings.Abstractions.dll",
-        "lib/net9.0/Tiktoken.Encodings.Abstractions.xml",
-        "lib/netstandard2.0/Tiktoken.Encodings.Abstractions.dll",
-        "lib/netstandard2.0/Tiktoken.Encodings.Abstractions.xml",
-        "lib/netstandard2.1/Tiktoken.Encodings.Abstractions.dll",
-        "lib/netstandard2.1/Tiktoken.Encodings.Abstractions.xml",
-        "nuget_icon.png",
-        "tiktoken.encodings.abstractions.2.2.0.nupkg.sha512",
-        "tiktoken.encodings.abstractions.nuspec"
-      ]
-    },
-    "Tiktoken.Encodings.cl100k/2.2.0": {
-      "sha512": "poFklFoMZQ6BKTbYos2OV0UAafuWJVOxuXShrFSRFhaZNzxdU7Q63KaAmSRXXXhryVfc+gguQIA/LrbgWJl63w==",
-      "type": "package",
-      "path": "tiktoken.encodings.cl100k/2.2.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "lib/net462/Tiktoken.Encodings.cl100k.dll",
-        "lib/net462/Tiktoken.Encodings.cl100k.xml",
-        "lib/net8.0/Tiktoken.Encodings.cl100k.dll",
-        "lib/net8.0/Tiktoken.Encodings.cl100k.xml",
-        "lib/net9.0/Tiktoken.Encodings.cl100k.dll",
-        "lib/net9.0/Tiktoken.Encodings.cl100k.xml",
-        "lib/netstandard2.0/Tiktoken.Encodings.cl100k.dll",
-        "lib/netstandard2.0/Tiktoken.Encodings.cl100k.xml",
-        "lib/netstandard2.1/Tiktoken.Encodings.cl100k.dll",
-        "lib/netstandard2.1/Tiktoken.Encodings.cl100k.xml",
-        "nuget_icon.png",
-        "tiktoken.encodings.cl100k.2.2.0.nupkg.sha512",
-        "tiktoken.encodings.cl100k.nuspec"
-      ]
-    },
-    "Tiktoken.Encodings.o200k/2.2.0": {
-      "sha512": "zcCxX5KIyCEGYOkoEr3hGpBaNQ5BxZdERCDVa2Pl21jJPaiaKAfopK1b11DZoLY4hWUt9v0hUKJ7An5LYU5t9Q==",
-      "type": "package",
-      "path": "tiktoken.encodings.o200k/2.2.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "lib/net462/Tiktoken.Encodings.o200k.dll",
-        "lib/net462/Tiktoken.Encodings.o200k.xml",
-        "lib/net8.0/Tiktoken.Encodings.o200k.dll",
-        "lib/net8.0/Tiktoken.Encodings.o200k.xml",
-        "lib/net9.0/Tiktoken.Encodings.o200k.dll",
-        "lib/net9.0/Tiktoken.Encodings.o200k.xml",
-        "lib/netstandard2.0/Tiktoken.Encodings.o200k.dll",
-        "lib/netstandard2.0/Tiktoken.Encodings.o200k.xml",
-        "lib/netstandard2.1/Tiktoken.Encodings.o200k.dll",
-        "lib/netstandard2.1/Tiktoken.Encodings.o200k.xml",
-        "nuget_icon.png",
-        "tiktoken.encodings.o200k.2.2.0.nupkg.sha512",
-        "tiktoken.encodings.o200k.nuspec"
-      ]
-    },
-    "tryAGI.Anthropic/3.8.0": {
-      "sha512": "d+kVC1mBv14DPuTh5AX5BtCC979sNZo7BdqjjSOc4KjpfOQQ8ROehhkqyRdO87YxdSYKj2JPc4B+9DOvjCO3ew==",
-      "type": "package",
-      "path": "tryagi.anthropic/3.8.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "lib/net462/Anthropic.dll",
-        "lib/net462/Anthropic.xml",
-        "lib/net8.0/Anthropic.dll",
-        "lib/net8.0/Anthropic.xml",
-        "lib/net9.0/Anthropic.dll",
-        "lib/net9.0/Anthropic.xml",
-        "lib/netstandard2.0/Anthropic.dll",
-        "lib/netstandard2.0/Anthropic.xml",
-        "nuget_icon.png",
-        "tryagi.anthropic.3.8.0.nupkg.sha512",
-        "tryagi.anthropic.nuspec"
-      ]
-    },
-    "tryAGI.OpenAI/4.2.0": {
-      "sha512": "kaTHHa139nH5AAsjMGjAD+OEMLSchPUXzoZjPtJcEBA1TBXTGrP92KjUaz7obIA9HgNfQ3lYZhuBVcnKTIZVgQ==",
-      "type": "package",
-      "path": "tryagi.openai/4.2.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "README.md",
-        "lib/net462/tryAGI.OpenAI.dll",
-        "lib/net462/tryAGI.OpenAI.xml",
-        "lib/net8.0/tryAGI.OpenAI.dll",
-        "lib/net8.0/tryAGI.OpenAI.xml",
-        "lib/net9.0/tryAGI.OpenAI.dll",
-        "lib/net9.0/tryAGI.OpenAI.xml",
-        "lib/netstandard2.0/tryAGI.OpenAI.dll",
-        "lib/netstandard2.0/tryAGI.OpenAI.xml",
-        "nuget_icon.png",
-        "tryagi.openai.4.2.0.nupkg.sha512",
-        "tryagi.openai.nuspec"
-      ]
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
-      "LangChain >= 0.17.1",
-      "LangChain.Providers.OpenAI >= 0.17.0",
+      "Npgsql >= 8.0.3",
       "Swashbuckle.AspNetCore >= 6.6.2"
     ]
   },
@@ -2171,13 +671,9 @@
         "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
-          "LangChain": {
+          "Npgsql": {
             "target": "Package",
-            "version": "[0.17.1, )"
-          },
-          "LangChain.Providers.OpenAI": {
-            "target": "Package",
-            "version": "[0.17.0, )"
+            "version": "[8.0.3, )"
           },
           "Swashbuckle.AspNetCore": {
             "target": "Package",
