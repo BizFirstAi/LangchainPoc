@@ -17,6 +17,8 @@ builder.Services.AddSwaggerGen(options =>
 // ── Core Services ──────────────────────────────────────────────
 builder.Services.AddScoped<IAgentService, LangChainAgentService>();
 builder.Services.AddScoped<RagService>();
+builder.Services.AddScoped<PlannerAgentService>();
+builder.Services.AddScoped<PlannerExecutorService>();
 
 // ── MCP Tool Services ──────────────────────────────────────────
 builder.Services.AddHttpClient<DuckDuckGoService>();
