@@ -14,8 +14,19 @@ builder.Services.AddSwaggerGen(options =>
     });
 });
 
+// ── Core Services ──────────────────────────────────────────────
 builder.Services.AddScoped<IAgentService, LangChainAgentService>();
 builder.Services.AddScoped<RagService>();
+
+// ── MCP Tool Services ──────────────────────────────────────────
+builder.Services.AddHttpClient<DuckDuckGoService>();
+builder.Services.AddHttpClient<WeatherService>();
+builder.Services.AddScoped<DuckDuckGoService>();
+builder.Services.AddScoped<WeatherService>();
+
+// ── ReAct Multi-Agent Services ─────────────────────────────────
+builder.Services.AddScoped<ReActAgentService>();
+builder.Services.AddScoped<ParallelAgentService>();
 
 builder.Services.AddCors(options =>
 {
@@ -36,5 +47,4 @@ app.UseSwaggerUI(c =>
 
 app.UseCors();
 app.MapControllers();
-
 app.Run();

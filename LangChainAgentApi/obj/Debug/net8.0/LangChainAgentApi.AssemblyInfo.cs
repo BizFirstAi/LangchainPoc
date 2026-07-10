@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LangChainAgentApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+65f8a9dc361997f7606d99bace11aa85bdf5ad60")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f1c3c2c457a66ec0f046f434f7d3aced1aa72c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("LangChainAgentApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LangChainAgentApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
