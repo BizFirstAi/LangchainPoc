@@ -1,6 +1,5 @@
 using Npgsql;
 using LangChainAgentApi.Models;
-using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
 
@@ -19,17 +18,47 @@ public class RagService
         _httpClient = httpClientFactory.CreateClient();
     }
 
+    private async Task<float[]> GetEmbeddingAsync(string text)
+    {
+        var ollamaBaseUrl = _configuration["Ollama:BaseUrl"] ?? "http://localhost:11434";
+        var embedModel = _configuration["Ollama:EmbedModel"] ?? "nomic-embed-text";
+
+        var payload = new { model = embedModel, prompt = text };
+        var json = JsonSerializer.Serialize(payload);
+        var content = new StringContent(json, Encoding.UTF8, "application/json");
+
+        var response = await _httpClient.PostAsync($"{ollamaBaseUrl}/api/embeddings", content);
+        var responseBody = await response.Content.ReadAsStringAsync();
+
+        using var doc = JsonDocument.Parse(responseBody);
+        var embeddingArray = doc.RootElement.GetProperty("embedding");
+
+        var result = new float[embeddingArray.GetArrayLength()];
+        int i = 0;
+        foreach (var val in embeddingArray.EnumerateArray())
+            result[i++] = val.GetSingle();
+
+        return result;
+    }
+
     public async Task<List<Document>> SearchDocumentsAsync(string query, int topK = 3)
     {
+        var embedding = await GetEmbeddingAsync(query);
+        var vectorLiteral = "[" + string.Join(",", embedding) + "]";
+
         var connectionString = _configuration.GetConnectionString("PostgreSQL")!;
         var documents = new List<Document>();
 
         await using var conn = new NpgsqlConnection(connectionString);
         await conn.OpenAsync();
 
-        var sql = "SELECT id, content, metadata, created_at FROM documents WHERE content ILIKE @query ORDER BY created_at DESC LIMIT @topK";
+        var sql = @"SELECT id, content, metadata, created_at
+                    FROM documents
+                    ORDER BY embedding <=> @embedding::vector
+                    LIMIT @topK";
+
         await using var cmd = new NpgsqlCommand(sql, conn);
-        cmd.Parameters.AddWithValue("query", $"%{query}%");
+        cmd.Parameters.AddWithValue("embedding", vectorLiteral);
         cmd.Parameters.AddWithValue("topK", topK);
 
         await using var reader = await cmd.ExecuteReaderAsync();
@@ -64,32 +93,35 @@ public class RagService
                 contextBuilder.AppendLine("No relevant documents found. Answer based on general knowledge.");
             }
 
-            var apiKey = _configuration["OpenAI:ApiKey"]!;
-            var modelId = _configuration["OpenAI:ModelId"] ?? "gpt-4o-mini";
+            var ollamaBaseUrl = _configuration["Ollama:BaseUrl"] ?? "http://localhost:11434";
+            var chatModel = _configuration["Ollama:ChatModel"] ?? "llama3.2";
 
             var payload = new
             {
-                model = modelId,
+                model = chatModel,
                 messages = new[]
                 {
                     new { role = "system", content = $"You are a helpful assistant.\n{contextBuilder}" },
                     new { role = "user", content = request.Question }
-                }
+                },
+                stream = false
             };
 
             var json = JsonSerializer.Serialize(payload);
-            using var httpRequest = new HttpRequestMessage(HttpMethod.Post, "https://api.openai.com/v1/chat/completions");
-            httpRequest.Headers.Authorization = new AuthenticationHeaderValue("Bearer", apiKey);
-            httpRequest.Content = new StringContent(json, Encoding.UTF8, "application/json");
+            var content = new StringContent(json, Encoding.UTF8, "application/json");
 
-            var httpResponse = await _httpClient.SendAsync(httpRequest, cancellationToken);
+            var httpResponse = await _httpClient.PostAsync(
+                $"{ollamaBaseUrl}/api/chat", content, cancellationToken);
             var responseBody = await httpResponse.Content.ReadAsStringAsync(cancellationToken);
 
             if (!httpResponse.IsSuccessStatusCode)
                 return new RagResponse { Success = false, Question = request.Question, Error = responseBody };
 
             using var doc = JsonDocument.Parse(responseBody);
-            var answer = doc.RootElement.GetProperty("choices")[0].GetProperty("message").GetProperty("content").GetString() ?? "";
+            var answer = doc.RootElement
+                .GetProperty("message")
+                .GetProperty("content")
+                .GetString() ?? "";
 
             return new RagResponse { Success = true, Question = request.Question, Answer = answer, SourceDocuments = docs };
         }
@@ -101,18 +133,32 @@ public class RagService
 
     public async Task<Document> AddDocumentAsync(DocumentRequest request)
     {
+        var embedding = await GetEmbeddingAsync(request.Content);
+        var vectorLiteral = "[" + string.Join(",", embedding) + "]";
+
         var connectionString = _configuration.GetConnectionString("PostgreSQL")!;
         await using var conn = new NpgsqlConnection(connectionString);
         await conn.OpenAsync();
 
-        var sql = "INSERT INTO documents (content, metadata) VALUES (@content, @metadata) RETURNING id, content, metadata, created_at";
+        var sql = @"INSERT INTO documents (content, metadata, embedding)
+                    VALUES (@content, @metadata, @embedding::vector)
+                    RETURNING id, content, metadata, created_at";
+
         await using var cmd = new NpgsqlCommand(sql, conn);
         cmd.Parameters.AddWithValue("content", request.Content);
         cmd.Parameters.AddWithValue("metadata", (object?)request.Metadata ?? DBNull.Value);
+        cmd.Parameters.AddWithValue("embedding", vectorLiteral);
 
         await using var reader = await cmd.ExecuteReaderAsync();
         await reader.ReadAsync();
-        return new Document { Id = reader.GetInt32(0), Content = reader.GetString(1), Metadata = reader.IsDBNull(2) ? null : reader.GetString(2), CreatedAt = reader.GetDateTime(3) };
+
+        return new Document
+        {
+            Id = reader.GetInt32(0),
+            Content = reader.GetString(1),
+            Metadata = reader.IsDBNull(2) ? null : reader.GetString(2),
+            CreatedAt = reader.GetDateTime(3)
+        };
     }
 
     public async Task<List<Document>> GetAllDocumentsAsync()
@@ -123,11 +169,18 @@ public class RagService
         await using var conn = new NpgsqlConnection(connectionString);
         await conn.OpenAsync();
 
-        await using var cmd = new NpgsqlCommand("SELECT id, content, metadata, created_at FROM documents ORDER BY created_at DESC", conn);
+        await using var cmd = new NpgsqlCommand(
+            "SELECT id, content, metadata, created_at FROM documents ORDER BY created_at DESC", conn);
         await using var reader = await cmd.ExecuteReaderAsync();
         while (await reader.ReadAsync())
         {
-            documents.Add(new Document { Id = reader.GetInt32(0), Content = reader.GetString(1), Metadata = reader.IsDBNull(2) ? null : reader.GetString(2), CreatedAt = reader.GetDateTime(3) });
+            documents.Add(new Document
+            {
+                Id = reader.GetInt32(0),
+                Content = reader.GetString(1),
+                Metadata = reader.IsDBNull(2) ? null : reader.GetString(2),
+                CreatedAt = reader.GetDateTime(3)
+            });
         }
         return documents;
     }

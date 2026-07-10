@@ -1,4 +1,3 @@
-using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
 using LangChainAgentApi.Models;
@@ -21,7 +20,7 @@ public class LangChainAgentService : IAgentService
     {
         _logger = logger;
         _configuration = configuration;
-        _httpClient = httpClientFactory.CreateClient("OpenAI");
+        _httpClient = httpClientFactory.CreateClient();
     }
 
     public async Task<AgentResponse> RunAsync(AgentRequest request, CancellationToken cancellationToken = default)
@@ -31,10 +30,8 @@ public class LangChainAgentService : IAgentService
 
         try
         {
-            var apiKey = _configuration["OpenAI:ApiKey"]
-                         ?? throw new InvalidOperationException("OpenAI:ApiKey is not configured.");
-
-            var modelId = _configuration["OpenAI:ModelId"] ?? "gpt-4o-mini";
+            var ollamaBaseUrl = _configuration["Ollama:BaseUrl"] ?? "http://localhost:11434";
+            var chatModel = _configuration["Ollama:ChatModel"] ?? "llama3.2";
 
             var systemPrompt = !string.IsNullOrWhiteSpace(request.SystemPrompt)
                 ? request.SystemPrompt
@@ -42,32 +39,28 @@ public class LangChainAgentService : IAgentService
 
             var payload = new
             {
-                model = modelId,
+                model = chatModel,
                 messages = new[]
                 {
                     new { role = "system", content = systemPrompt },
                     new { role = "user",   content = request.Text }
-                }
+                },
+                stream = false
             };
 
             var json = JsonSerializer.Serialize(payload);
             var content = new StringContent(json, Encoding.UTF8, "application/json");
 
-            using var httpRequest = new HttpRequestMessage(HttpMethod.Post,
-                "https://api.openai.com/v1/chat/completions");
-            httpRequest.Headers.Authorization =
-                new AuthenticationHeaderValue("Bearer", apiKey);
-            httpRequest.Content = content;
+            var httpResponse = await _httpClient.PostAsync(
+                $"{ollamaBaseUrl}/api/chat", content, cancellationToken);
 
-            var httpResponse = await _httpClient.SendAsync(httpRequest, cancellationToken);
             var responseBody = await httpResponse.Content.ReadAsStringAsync(cancellationToken);
 
             if (!httpResponse.IsSuccessStatusCode)
-                return Fail(request.Text, $"OpenAI error {httpResponse.StatusCode}: {responseBody}");
+                return Fail(request.Text, $"Ollama error {httpResponse.StatusCode}: {responseBody}");
 
             using var doc = JsonDocument.Parse(responseBody);
             var responseText = doc.RootElement
-                .GetProperty("choices")[0]
                 .GetProperty("message")
                 .GetProperty("content")
                 .GetString() ?? "(no response)";

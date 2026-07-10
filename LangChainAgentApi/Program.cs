@@ -15,6 +15,7 @@ builder.Services.AddSwaggerGen(options =>
 });
 
 builder.Services.AddScoped<IAgentService, LangChainAgentService>();
+builder.Services.AddScoped<RagService>();
 
 builder.Services.AddCors(options =>
 {
